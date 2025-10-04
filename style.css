@@ -16,9 +16,7 @@ table {
 width: 100%;
 border-collapse: collapse;
 background-color: white;
-box-shadow: 0 4px 10px rgba(185, 41, 41, 0.1);
 border-radius: 8px;
-overflow: hidden;
 }
 
 
